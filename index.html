@@ -2204,7 +2204,7 @@ body.atSea.aiming #waterView #message:not(.dryBank),#waterView.retrieving #messa
         else if((kind==='practice'||kind==='contest')&&round&&typeof round==='object'){
           if(countedRounds.has(round))return;countedRounds.add(round);
         }else return;
-        enqueue('event','game_play_tsuribito',{game_title:'tsuribiyori',game_version:'1.16.2',game_mode:kind});
+        enqueue('event','game_play_tsuribito',{game_title:'tsuribiyori',game_version:'1.16.2',game_mode:kind});;try{if(location.protocol==='https:'&&location.hostname==='akrrx7-lgtm.github.io'&&!window['ga-disable-G-PD1WJ5QZM0'])enqueue('event','els_game_play',{send_to:id,game_name:"釣り日和",game_id:"tsuribito",game_category:"メインゲーム",play_action:'start'})}catch(_){}
       }catch(_){/* Analytics must never interrupt play. */}
     }
   };
